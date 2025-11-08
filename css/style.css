@@ -1,0 +1,420 @@
+/* -------------------------------------------------------
+   ESTILOS GENERALES
+---------------------------------------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #faf8f5;
+  color: #3a2e25;
+  line-height: 1.6;
+  overflow-x: hidden;
+  text-align: center;
+}
+
+
+/* -------------------------------------------------------
+   ENCABEZADO Y NAVEGACIÓN
+---------------------------------------------------------- */
+header {
+  background: linear-gradient(120deg, #e7dccf, #f2eee6);
+  padding: 20px 0;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+header h1 {
+  font-size: 2rem;
+  color: #7b5e3e;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #3a2e25;
+  background-color: #f9f6f1;
+  padding: 8px 18px;
+  border-radius: 25px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border: 1px solid #d9cbb7;
+}
+
+nav ul li a:hover {
+  background-color: #8b6f47;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+
+
+/* Ajuste de la imagen (derecha) */
+section img {
+  width: 250px; /* Tamaño de la imagen */
+  height: auto;
+  border-radius: 10px; /* Bordes redondeados opcionales */
+  object-fit: cover;
+}
+
+/* 📱 Diseño responsive para pantallas pequeñas */
+@media (max-width: 768px) {
+  section {
+    flex-direction: column; /* Imagen debajo del texto */
+    text-align: center;
+  }
+
+  section img {
+    width: 180px;
+    margin-top: 20px;
+  }
+}
+
+/* -------------------------------------------------------
+   SECCIONES GENERALES
+---------------------------------------------------------- */
+section {
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 40px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+section:hover {
+  transform: translateY(-5px);
+}
+
+section h2 {
+  text-align: center;
+  color: #8b6f47;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+}
+
+
+/* -------------------------------------------------------
+   SECCIÓN PRESENTACIÓN
+---------------------------------------------------------- */
+.presentation {
+  text-align: center;
+}
+
+.presentation p {
+  font-size: 1rem;
+  margin-bottom: 12px;
+}
+
+.presentation ul {
+  list-style: none;
+  padding: 0;
+}
+
+.presentation li {
+  padding: 6px 0;
+  font-weight: 500;
+}
+
+/* -------------------------------------------------------
+   SECCIONES DE TRABAJOS (IMÁGENES Y VIDEOS)
+---------------------------------------------------------- */
+
+
+/* Contenedor general de las tarjetas */
+.gallery {
+  display: flex;
+  flex-wrap: wrap; /* permite que bajen a la siguiente fila */
+  justify-content: center;
+  gap: 30px; /* espacio entre tarjetas */
+  padding: 40px;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.gallery-item {
+  background-color: #f9f6f1;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.gallery-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.gallery-item img,
+.gallery-item video {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.gallery-item p {
+  font-size: 0.95rem;
+  color: #3a2e25;
+}
+
+
+.card {
+  background-color: #fffaf5;  /* Fondo suave */
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  overflow: hidden;           /* Evita que se salga el contenido */
+  text-align: center;
+  padding: 15px;
+  transition: transform 0.3s ease;
+  width: 300px;               /* Tamaño uniforme */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+/* 🎬 Imágenes y videos del mismo tamaño */
+.card img,
+.card video {
+  width: 100%;
+  height: 180px;             /* 🔹 Ajusta si quieres más o menos alto */
+  object-fit: cover;         /* Mantiene proporción sin deformar */
+  border-radius: 12px;
+  display: block;
+  background-color: #000;    /* En caso de videos que no cargan */
+}
+
+/* ✨ Texto descriptivo */
+.card p {
+  min-height: 50px;          /* Mantiene altura pareja entre tarjetas */
+  margin-top: 12px;
+  font-size: 15px;
+  color: #3a2d1f;
+  line-height: 1.4;
+}
+
+/* 💫 Efecto al pasar el mouse */
+.card:hover {
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  transform: translateY(-10px);
+}
+
+/* -------------------------------------------------------
+   FOOTER ELEGANTE
+---------------------------------------------------------- */
+footer {
+  background: linear-gradient(180deg, #f9f6f1 0%, #f3efe9 100%);
+  color: #3a2e25;
+  padding: 60px 0 20px;
+  position: relative;
+  overflow: hidden;
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* ---------- DECORACIÓN CON FIGURAS ---------- */
+footer::before {
+  content: "";
+  position: absolute;
+  top: -40px;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  background: url('https://www.transparenttextures.com/patterns/white-wave.png');
+  opacity: 0.3;
+  transform: rotate(180deg);
+}
+
+
+/* ---------- CONTENEDOR ---------- */
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: flex-start;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ---------- INFORMACIÓN ---------- */
+.footer-info, .footer-map {
+  flex: 1;
+  min-width: 320px;
+}
+
+.footer-info h3 {
+  font-size: 1.5rem;
+  color: #8b6f47;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.footer-info p {
+  font-size: 1rem;
+  margin: 8px 0;
+}
+
+.footer-info i {
+  color: #8b6f47;
+  margin-right: 10px;
+}
+
+/* ---------- MAPA ---------- */
+.footer-map iframe {
+  width: 100%;
+  height: 220px;
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* ---------- LÍNEA ---------- */
+.footer-divider {
+  width: 80%;
+  height: 1px;
+  background: rgba(0,0,0,0.1);
+  margin: 40px auto;
+}
+
+/* ---------- DERECHOS ---------- */
+.footer-bottom {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #7a6b5a;
+  padding-top: 10px;
+  letter-spacing: 0.5px;
+}
+
+/* ---------- RESPONSIVO ---------- */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-info, .footer-map {
+    text-align: center;
+  }
+}
+
+/* ---------- DECORACIÓN FINAL ---------- */
+footer::after {
+  content: "";
+  position: absolute;
+  bottom: -60px;
+  left: -10%;
+  width: 120%;
+  height: 120px;
+  background: radial-gradient(circle at top, rgba(139, 111, 71, 0.15) 0%, transparent 70%);
+  transform: rotate(3deg);
+}
+
+/* ---------- AJUSTES DE TEXTO EN EL BODY ---------- */
+.presentation p {
+  font-size: 1rem;
+  margin-bottom: 20px;  /* más espacio entre párrafos */
+  line-height: 1.8;     /* hace el texto más cómodo de leer */
+}
+
+
+/* ---------- FOOTER ELEGANTE (ACTUALIZADO) ---------- */
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* centrado visual */
+  align-items: flex-start;
+  gap: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ---------- CONTACTO (más angosto y elegante) ---------- */
+.footer-info {
+  flex: 0.8;
+  max-width: 350px;
+  background: #fffdf9;
+  padding: 25px 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  text-align: left;
+}
+
+.footer-info h3 {
+  font-size: 1.4rem;
+  color: #8b6f47;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #e6d5b8;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.footer-info p {
+  font-size: 1rem;
+  margin: 12px 0;
+  color: #3a2e25;
+}
+
+.footer-info i {
+  color: #8b6f47;
+  margin-right: 8px;
+}
+
+/* ---------- MAPA (ajustado para equilibrio visual) ---------- */
+.footer-map {
+  flex: 1;
+  min-width: 300px;
+}
+
+.footer-map iframe {
+  width: 100%;
+  height: 200px;
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* ---------- RESPONSIVO (para celulares) ---------- */
+@media (max-width: 768px) {
+  .footer-info {
+    text-align: center;
+    max-width: 90%;
+  }
+
+  .footer-map iframe {
+    height: 220px;
+  }
+}
+
